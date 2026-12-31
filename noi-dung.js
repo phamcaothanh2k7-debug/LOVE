@@ -4,7 +4,7 @@
 window.NOI_DUNG = {
 
   // Tên hoặc biệt danh của người yêu. Để trống thì trang ghi "người yêu ơi".
-  tenNguoiYeu: "",
+  tenNguoiYeu: "Đan Anh",
 
   // Ngày bắt đầu yêu: năm-tháng-ngày
   ngayYeu: "2024-07-26",
@@ -16,9 +16,12 @@ window.NOI_DUNG = {
   // TÂM THƯ: viết vào giữa hai dấu ` bên dưới.
   // Xuống dòng thoải mái, trang giữ nguyên. Chỉ cần tránh dùng dấu ` trong thư.
   tamThu: `
-
+Đan Anh yêu dấu của anh !
+Vậy là mình đã cùng nhau bước sang một năm mới, năm 2027 tràn đầy hạnh phúc. Trước hết, anh chúc em một năm mới tuyệt vời, nhiều may mắn, năng lượng, luôn xinh đẹp, khỏe mạnh và đặc biệt là yêu anh thật nhiều nữa nhé. Anh vẫn nhớ ngày mình bắt đầu yêu nhau là ngày 26/7/2024, đến hôm nay, tình cảm của anh vẫn luôn vẹn nguyên đong đầy như ngày đầu. Dù anh có đôi lúc vụng về, không hiểu ý em, hay làm em buồn, mong em hãy luôn kiên nhẫn, yêu thương anh nhé, anh cũng luôn cố gắng hoàn thiện bản thân mình để có thể trở nên tốt hơn, xứng đáng là một người em có thể tin tưởng và luôn dựa vào sau này. Năm tới là một năm bận rộn cũng như có những thử thách đang chờ anh và em phía trước, đặc biệt là kì thi đại học 2027 của em. Nhưng anh tin rằng chúng mình sẽ vững vàng cùng nhau hoàn thành xuất sắc nhé, em bé xinh đẹp, giỏi giang của anh. Anh mãi yêu em <3
 `,
 
   // Ký tên cuối thư, ví dụ: "Yêu em, Anh". Để trống thì không hiện.
-  kyTen: "",
+  kyTen: `Người yêu của em
+Thành
+Phạm Cao Thành`,
 };
