@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chúc mừng năm mới 2027</title>
+<meta name="description" content="Có một bức thư đang đợi bạn mở.">
+<meta property="og:title" content="Chúc mừng năm mới 2027">
+<meta property="og:description" content="Có một bức thư đang đợi bạn mở.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f0a2b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92'><path fill='%23e8345f' d='M50 91C18 66 1 48 1 27 1 11 13 1 26 1c10 0 19 6 24 15C55 7 64 1 74 1c13 0 25 10 25 26 0 21-17 39-49 64z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Mali:wght@400;500&family=Yeseva+One&display=swap">
+<style>
+:root {
+  --night: #1f0a2b;
+  --plum: #4d1245;
+  --rose: #a8285a;
+  --coral: #f27d80;
+  --peach: #ffc4b5;
+  --morning: #ffe8e4;
+  --ink: #3d0a2a;
+  --moon: #ffeaf0;
+  --red: #d81f4c;
+  --display: "Yeseva One", Georgia, serif;
+  --body: "Be Vietnam Pro", system-ui, sans-serif;
+  --hand: "Mali", "Segoe Print", cursive;
+}
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--night); -webkit-text-size-adjust: 100%; }
+body { font: 400 1.0625rem/1.6 var(--body); color: var(--ink); background: var(--morning); overflow-x: hidden; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
+
+/* ---------- Giao thừa ---------- */
+.night {
+  position: relative; min-height: 100vh; min-height: 100svh;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 3rem 1.25rem 5rem; text-align: center; color: var(--moon);
+  background: linear-gradient(var(--night), var(--plum) 58%, var(--rose));
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.night::before {
+  content: ""; position: absolute; inset: 0 0 35%; opacity: .7;
+  background-image:
+    radial-gradient(1.2px 1.2px at 22% 31%, #fff, transparent),
+    radial-gradient(1px 1px at 71% 18%, #ffd9e4, transparent),
+    radial-gradient(1.6px 1.6px at 47% 74%, #fff, transparent),
+    radial-gradient(1px 1px at 88% 62%, #ffd9e4, transparent),
+    radial-gradient(1px 1px at 9% 83%, #fff, transparent);
+  background-size: 310px 270px;
+}
+.year {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  font: 400 clamp(6.5rem, 31vw, 21rem)/1 var(--display);
+}
+.year svg { width: .66em; height: auto; margin: .04em .05em 0; fill: #ff4d74; animation: beat 1.8s ease-in-out infinite; }
+@keyframes beat { 0%, 40%, 100% { transform: scale(1); } 12% { transform: scale(1.09); } 24% { transform: scale(1.01); } 32% { transform: scale(1.05); } }
+.night h1 {
+  position: relative; margin-top: 1.5rem; text-wrap: balance;
+  font: 400 clamp(1.75rem, 5.4vw, 3.25rem)/1.3 var(--display);
+}
+.who { display: block; }
+.night p { position: absolute; bottom: 2rem; left: 1rem; right: 1rem; }
+
+/* ---------- Bình minh: số ngày yêu ---------- */
+.dawn {
+  padding: clamp(4rem, 12vh, 8rem) 1.25rem clamp(4rem, 10vh, 7rem); text-align: center;
+  background: linear-gradient(var(--rose), var(--coral) 48%, var(--peach));
+}
+.sun {
+  width: min(82vw, 27rem); aspect-ratio: 1; margin: 0 auto; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: linear-gradient(#ffe9a8, #ffc46f 55%, #ff9f72);
+  box-shadow: 0 0 0 1.6rem rgb(255 205 130 / .2), 0 0 7rem 2rem rgb(255 200 130 / .5);
+  transform: translateY(7rem); transition: transform 1.8s cubic-bezier(.16, .8, .3, 1);
+}
+.sun.up { transform: none; }
+.sun span { font-weight: 500; font-size: clamp(1rem, 4.2vw, 1.3rem); }
+.sun strong { font: 400 clamp(6rem, 29vw, 10rem)/1.12 var(--display); color: var(--red); }
+.clock { margin-top: 4rem; font-weight: 600; font-size: clamp(1.25rem, 5.4vw, 1.9rem); font-variant-numeric: tabular-nums; }
+.since { margin-top: .6rem; text-wrap: balance; }
+.next { margin-top: 1.25rem; text-wrap: balance; }
+
+/* ---------- Buổi sáng: tâm thư ---------- */
+.morning { padding: clamp(3rem, 9vh, 6rem) 1rem 5rem; background: linear-gradient(var(--peach), var(--morning) 24rem); }
+.morning h2 { text-align: center; font: 400 clamp(1.75rem, 5.4vw, 2.75rem)/1.3 var(--display); text-wrap: balance; margin-bottom: 3rem; }
+.stage { max-width: 36rem; margin: 0 auto; container-type: inline-size; }
+.roll {
+  position: relative; z-index: 2; width: calc(100% - 1.75rem); margin: 0 auto;
+  display: grid; grid-template-rows: 0fr; visibility: hidden;
+  transition: grid-template-rows 1.8s .55s cubic-bezier(.3, .1, .2, 1), margin-bottom .9s .55s ease-out, visibility 0s .55s;
+}
+.roll > div { min-height: 0; overflow: hidden; }
+.paper { background: #fffbfb; padding: 2rem clamp(1.1rem, 6cqw, 2.75rem) calc(36cqw + 1rem); outline: none; }
+.lines {
+  min-height: 20rem; font: 400 1.125rem/2.5rem var(--hand); color: #4b1836;
+  white-space: pre-wrap; overflow-wrap: break-word;
+  background: repeating-linear-gradient(transparent 0 calc(2.5rem - 1px), #f6cdd6 calc(2.5rem - 1px) 2.5rem);
+}
+.sign { margin-top: 1.25rem; text-align: right; font: 500 1.25rem/1.6 var(--hand); color: var(--red); white-space: pre-line; }
+.hint { font: 400 .95rem/1.6 var(--body); padding-top: 1rem; }
+
+.envelope { position: relative; aspect-ratio: 8 / 5; cursor: pointer; filter: none; }
+.envelope > * { position: absolute; inset: 0; }
+.back { z-index: 0; background: #b3173f; border-radius: 0 0 .75rem .75rem; box-shadow: 0 1.5rem 2.5rem -1rem rgb(120 20 60 / .35); }
+.pocket { z-index: 3; overflow: hidden; background: #ee5478; border-radius: 0 0 .75rem .75rem; clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%); }
+.pocket::after { content: ""; position: absolute; inset: 0; background: #f56a8a; clip-path: polygon(0 100%, 50% 46%, 100% 100%); }
+.envelope .flap {
+  z-index: 4; bottom: auto; height: 60%; background: #d93260; clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top; transform: perspective(70rem) rotateX(0);
+  transition: transform .8s ease-in-out, z-index 0s .4s, background .8s;
+}
+.envelope .seal {
+  z-index: 6; inset: 58% auto auto 50%; width: 5rem; height: 5rem; padding: 0;
+  transform: translate(-50%, -50%); border: 0; cursor: pointer; background: #fff1d6;
+  border-radius: 48% 52% 50% 50% / 52% 47% 53% 48%;
+  box-shadow: 0 .3rem .9rem rgb(80 5 35 / .4), inset 0 0 0 .4rem #ffe0ac;
+  transition: transform .4s, opacity .3s, visibility 0s .4s;
+}
+.seal svg { width: 2.1rem; fill: var(--red); display: block; margin: .15rem auto 0; animation: beat 1.8s ease-in-out infinite; }
+.seal:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.tip { text-align: center; margin-top: 1.75rem; transition: opacity .3s; }
+
+.open .roll { grid-template-rows: 1fr; visibility: visible; margin-bottom: -36cqw; }
+.open .envelope { cursor: default; }
+.open .flap { transform: perspective(70rem) rotateX(180deg); z-index: 1; background: #c4204d; }
+.open .seal { transform: translate(-50%, -50%) scale(1.5); opacity: 0; visibility: hidden; }
+.open .tip { opacity: 0; }
+
+.end { text-align: center; padding: 0 1.25rem 5rem; font: 400 clamp(1.3rem, 4.6vw, 1.9rem)/1.4 var(--display); color: var(--red); text-wrap: balance; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: 0s !important; transition-delay: 0s !important; }
+}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="night" id="night">
+  <div class="year" role="img" aria-label="2027">
+    <span aria-hidden="true">2</span>
+    <svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 91C18 66 1 48 1 27 1 11 13 1 26 1c10 0 19 6 24 15C55 7 64 1 74 1c13 0 25 10 25 26 0 21-17 39-49 64z"/></svg>
+    <span aria-hidden="true">27</span>
+  </div>
+  <h1>Chúc mừng năm mới, <span class="who"><span id="ten">người yêu</span> ơi</span></h1>
+  <p>Chạm lên trời để bắn pháo hoa</p>
+</header>
+
+<main>
+  <section class="dawn" aria-label="Số ngày yêu nhau">
+    <div class="sun" id="sun">
+      <span>Chúng mình yêu nhau</span>
+      <strong id="ngay">889</strong>
+      <span id="donvi">ngày rồi</span>
+    </div>
+    <p class="clock" id="dongho"></p>
+    <p class="since" id="tu"></p>
+    <p class="next" id="moc"></p>
+  </section>
+
+  <section class="morning">
+    <h2>Sáng đầu năm, có thư gửi đến</h2>
+    <div class="stage" id="stage">
+      <div class="roll"><div>
+        <article class="paper" id="paper" tabindex="-1" aria-label="Tâm thư">
+          <div class="lines" id="thu"></div>
+          <p class="sign" id="ky" hidden></p>
+        </article>
+      </div></div>
+      <div class="envelope" id="envelope">
+        <div class="back"></div>
+        <div class="flap"></div>
+        <div class="pocket"></div>
+        <button class="seal" id="seal" aria-label="Mở thư" aria-expanded="false" aria-controls="paper">
+          <svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 91C18 66 1 48 1 27 1 11 13 1 26 1c10 0 19 6 24 15C55 7 64 1 74 1c13 0 25 10 25 26 0 21-17 39-49 64z"/></svg>
+        </button>
+      </div>
+      <p class="tip">Chạm vào trái tim để mở thư</p>
+    </div>
+  </section>
+</main>
+<footer class="end">Năm 2027, mình lại yêu nhau tiếp nhé.</footer>
+
+<script src="noi-dung.js"></script>
+<script>
+const C = Object.assign({ tenNguoiYeu: "", ngayYeu: "2024-07-26", tinhCaNgayDau: false, tamThu: "", kyTen: "" }, window.NOI_DUNG);
+const $ = id => document.getElementById(id);
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- Nội dung ---------- */
+if (C.tenNguoiYeu.trim()) $("ten").textContent = C.tenNguoiYeu.trim();
+const letter = C.tamThu.replace(/^\s*\n|\s+$/g, "");
+$("thu").textContent = letter;
+if (!letter && /^(|localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+  // Lời nhắc này chỉ hiện khi xem thử trên máy, không hiện trên GitHub.
+  const h = document.createElement("p");
+  h.className = "hint";
+  h.textContent = "Thư còn trống. Mở tệp noi-dung.js để viết tâm thư vào đây.";
+  $("thu").before(h);
+}
+if (C.kyTen.trim()) { $("ky").textContent = C.kyTen.trim(); $("ky").hidden = false; }
+
+/* ---------- Đếm ngày, luôn theo giờ Việt Nam ---------- */
+const DAY = 864e5, VN = 7 * 36e5;
+const [sy, sm, sd] = C.ngayYeu.split("-").map(Number);
+const start = Date.UTC(sy, sm - 1, sd);
+const two = n => String(n).padStart(2, "0");
+const dmy = t => { const d = new Date(t); return `${d.getUTCDate()}/${d.getUTCMonth() + 1}/${d.getUTCFullYear()}`; };
+
+function addMonths(n) {
+  const last = new Date(Date.UTC(sy, sm + n, 0)).getUTCDate();
+  return Date.UTC(sy, sm - 1 + n, Math.min(sd, last));
+}
+function tick() {
+  const now = Date.now() + VN, today = Math.floor(now / DAY) * DAY;
+  const extra = C.tinhCaNgayDau ? 1 : 0;
+  const days = Math.round((today - start) / DAY) + extra;
+  const t = new Date(now), n = new Date(today);
+  let months = (n.getUTCFullYear() - sy) * 12 + n.getUTCMonth() - (sm - 1);
+  if (addMonths(months) > today) months--;
+  const parts = [[Math.floor(months / 12), "năm"], [months % 12, "tháng"], [Math.round((today - addMonths(months)) / DAY), "ngày"]]
+    .filter(p => p[0]).map(p => p.join(" ")).join(" ");
+  $("ngay").textContent = days.toLocaleString("vi-VN");
+  $("dongho").textContent = `${two(t.getUTCHours())} giờ ${two(t.getUTCMinutes())} phút ${two(t.getUTCSeconds())} giây`;
+  $("tu").textContent = `${parts ? parts + ", " : ""}kể từ ${dmy(start)}`;
+  const goal = Math.ceil(days / 500) * 500;
+  $("moc").textContent = goal === days
+    ? `Hôm nay tròn ${days} ngày yêu nhau!`
+    : `Còn ${goal - days} ngày nữa là tròn ${goal} ngày, vào ${dmy(start + (goal - extra) * DAY)}`;
+}
+tick(); setInterval(tick, 1000);
+
+new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { $("sun").classList.add("up"); o.disconnect(); } }, { threshold: .15 }).observe($("sun"));
+
+/* ---------- Pháo hoa trái tim ---------- */
+const cv = $("sky"), g = cv.getContext("2d");
+let W, H, rockets = [], sparks = [], running = false, last = 0;
+function size() {
+  const r = Math.min(devicePixelRatio || 1, 2);
+  W = innerWidth; H = innerHeight;
+  cv.width = W * r; cv.height = H * r; g.setTransform(r, 0, 0, r, 0, 0);
+}
+size(); addEventListener("resize", size);
+const NIGHT = ["#ff6f91", "#ffd27a", "#ffb3c7", "#ff8a6b", "#fff0f4"], LIGHT = ["#d81f4c", "#f0567a", "#ff8a5c"];
+const pick = a => a[Math.random() * a.length | 0];
+
+function burst(x, y, scale, colors) {
+  const c = pick(colors), c2 = pick(colors), N = 64;
+  for (let ring = 0; ring < 2; ring++) for (let i = 0; i < N; i++) {
+    const a = i / N * Math.PI * 2, k = scale * (ring ? .55 : 1) * (.96 + Math.random() * .08);
+    sparks.push({
+      x, y, c: ring ? c2 : c, life: 1, fade: .38 + Math.random() * .16,
+      vx: 16 * Math.sin(a) ** 3 * k,
+      vy: -(13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a)) * k
+    });
+  }
+  wake();
+}
+function launch(x, y) { rockets.push({ x, y: H + 10, ty: y }); wake(); }
+function wake() { if (!running) { running = true; last = performance.now(); requestAnimationFrame(frame); } }
+function frame(now) {
+  const dt = Math.min((now - last) / 1000, .08); last = now;
+  g.clearRect(0, 0, W, H); g.save(); g.translate(0, -scrollY); g.lineCap = "round"; g.lineWidth = 2.2;
+  rockets = rockets.filter(r => {
+    r.y -= Math.max((r.y - r.ty) * 2.6, 90) * dt;
+    g.strokeStyle = "#ffe1b0"; g.globalAlpha = .85;
+    g.beginPath(); g.moveTo(r.x, r.y); g.lineTo(r.x, r.y + 16); g.stroke();
+    if (r.y > r.ty) return true;
+    burst(r.x, r.y, Math.min(W, 900) / 60 * (.75 + Math.random() * .45), NIGHT);
+    return false;
+  });
+  sparks = sparks.filter(p => {
+    const drag = Math.exp(-1.5 * dt);
+    p.vx *= drag; p.vy = p.vy * drag + 26 * dt;
+    p.x += p.vx * dt; p.y += p.vy * dt; p.life -= p.fade * dt;
+    if (p.life <= 0) return false;
+    g.globalAlpha = Math.min(1, p.life * 1.6); g.strokeStyle = p.c;
+    g.beginPath(); g.moveTo(p.x, p.y); g.lineTo(p.x - p.vx * .05, p.y - p.vy * .05); g.stroke();
+    return true;
+  });
+  g.restore();
+  if (rockets.length || sparks.length) requestAnimationFrame(frame);
+  else { running = false; g.clearRect(0, 0, W, H); }
+}
+if (!calm) {
+  const auto = () => {
+    if (!document.hidden && scrollY < H * .5) launch(W * (.12 + Math.random() * .76), H * (.12 + Math.random() * .3));
+    setTimeout(auto, 1700 + Math.random() * 1600);
+  };
+  setTimeout(auto, 500);
+}
+$("night").addEventListener("click", e => launch(e.clientX, e.clientY + scrollY));
+
+/* ---------- Mở thư ---------- */
+$("envelope").addEventListener("click", () => {
+  const st = $("stage");
+  if (st.classList.contains("open")) return;
+  const b = $("seal").getBoundingClientRect();
+  if (!calm) burst(b.left + b.width / 2, b.top + scrollY + b.height / 2, Math.min(W, 900) / 70, LIGHT);
+  st.classList.add("open");
+  $("seal").setAttribute("aria-expanded", "true");
+  setTimeout(() => $("paper").focus({ preventScroll: true }), 700);
+});
+</script>
+</body>
+</html>
