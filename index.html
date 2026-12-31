@@ -182,7 +182,7 @@ button.shot { cursor: zoom-in; }
   white-space: pre-wrap; overflow-wrap: break-word; line-height: var(--lh, 1.6em);
   background: linear-gradient(#f6cdd6, #f6cdd6) 0 100% / 100% 1px no-repeat, repeating-linear-gradient(transparent 0 calc(var(--lh, 26px) - 1px), #f6cdd6 calc(var(--lh, 26px) - 1px) var(--lh, 26px));
 }
-.foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-top: .6em; }
+.foot { display: flex; align-items: flex-end; justify-content: space-between; gap: .6rem; margin-top: .6em; }
 .sign { text-align: right; font-weight: 500; line-height: 1.4; color: var(--red); white-space: pre-line; margin-left: auto; }
 .close { font: 500 .9375rem/1 var(--body); color: #fff; background: var(--red); border: 0; border-radius: .4rem; min-height: 2.75rem; padding: 0 1.1rem; cursor: pointer; white-space: nowrap; }
 
@@ -242,9 +242,9 @@ button.shot { cursor: zoom-in; }
 </dialog>
 <dialog class="zoom" id="zoom" aria-label="Xem ảnh"><img alt=""></dialog>
 
-<script src="noi-dung.js?v=7"></script>
+<script src="noi-dung.js?v=9"></script>
 <script>
-const C = Object.assign({ loiChao: "Happy New Year", loiKet: "Love Dan Anh Forever", chuNgay: "days love", ngayYeu: "2024-07-26", tinhCaNgayDau: false, anhDoi: "", anhEmAy: [], tamThu: "", kyTen: "" }, window.NOI_DUNG);
+const C = Object.assign({ loiChao: "Happy New Year", loiKet: "Love Dan Anh Forever", chuNgay: "days love", ngayYeu: "2024-07-26", tinhCaNgayDau: false, anhDoi: "", anhEmAy: [], ghiAm: "", tamThu: "", kyTen: "" }, window.NOI_DUNG);
 const $ = id => document.getElementById(id);
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -337,6 +337,10 @@ $("scene").addEventListener("click", e => { if (!calm && !e.target.closest(".env
 
 /* ---------- Thư: chọn cỡ chữ lớn nhất mà cả lá thư vẫn vừa màn hình ---------- */
 const box = $("letter"), paper = $("paper");
+/* ---------- Giọng nói: phát khi mở thư, dừng khi đóng thư ---------- */
+const voice = new Audio();
+if (C.ghiAm) { voice.preload = "auto"; voice.src = C.ghiAm; }
+const speak = () => { if (C.ghiAm) voice.play().catch(() => {}); };
 function fit() {
   for (let px = 21; px >= 12; px -= .5) {
     paper.style.fontSize = px + "px";
@@ -349,11 +353,12 @@ $("envelope").addEventListener("click", () => {
   const b = $("seal").getBoundingClientRect();
   if (!calm) burst(b.left + b.width / 2, b.top + scrollY + b.height / 2, Math.min(W, 900) / 60, LIGHT);
   $("stage").classList.add("open");
+  speak(); // phải gọi ngay trong cú chạm thì điện thoại mới cho phát
   setTimeout(() => { box.showModal(); fit(); }, calm ? 0 : 480);
 });
 $("close").addEventListener("click", () => box.close());
 box.addEventListener("click", e => { if (e.target === box) box.close(); });
-box.addEventListener("close", () => $("stage").classList.remove("open"));
+box.addEventListener("close", () => { $("stage").classList.remove("open"); voice.pause(); if (C.ghiAm) voice.currentTime = 0; });
 addEventListener("resize", () => { if (box.open) fit(); });
 document.fonts.load("16px Mali", "Đan Anh").then(() => { if (box.open) fit(); }, () => {});
 </script>

@@ -26,6 +26,9 @@ window.NOI_DUNG = {
   // true : 26/7/2024 là ngày thứ 1 (kết quả nhiều hơn 1)
   tinhCaNgayDau: false,
 
+  // Giọng nói phát khi mở thư, ví dụ: "am-thanh/loi-nhan.mp3". Để trống thì không có.
+  ghiAm: "am-thanh/loi-nhan.mp3",
+
   // TÂM THƯ: viết vào giữa hai dấu ` bên dưới.
   // Xuống dòng thoải mái, trang giữ nguyên. Chỉ cần tránh dùng dấu ` trong thư.
   tamThu: `
