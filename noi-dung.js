@@ -9,6 +9,16 @@ window.NOI_DUNG = {
   // Dòng cuối màn hình
   loiKet: "Love Dan Anh Forever",
 
+  // Chữ dưới số ngày trong vòng tròn
+  chuNgay: "days love",
+
+  // Ảnh hai người, nằm trong khung phim ở giữa. Ví dụ: "anh/doi.jpg"
+  anhDoi: "",
+
+  // 4 ảnh của em, theo thứ tự: trên trái, trên phải, dưới trái, dưới phải
+  // Ví dụ: ["anh/1.jpg", "anh/2.jpg", "anh/3.jpg", "anh/4.jpg"]
+  anhEmAy: ["", "", "", ""],
+
   // Ngày bắt đầu yêu: năm-tháng-ngày
   ngayYeu: "2024-07-26",
 
