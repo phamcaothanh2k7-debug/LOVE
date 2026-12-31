@@ -45,7 +45,7 @@ h1 { color: var(--rose); font: 400 min(4.4svh, 8.6vw)/1.2 var(--display); }
 
 /* ---------- Bố cục màn hình dọc ---------- */
 .board {
-  --f: min(31svh, 48vw); --p: min(22vw, 14.5svh);
+  --f: min(27.5svh, 46vw); --p: min(22vw, 14.5svh);
   width: 100%; max-width: 46rem; display: grid; align-items: center; justify-items: center;
   grid-template: "p1 film p2" 1fr "p3 film p4" 1fr / 1fr var(--f) 1fr;
 }
@@ -56,7 +56,7 @@ h1 { color: var(--rose); font: 400 min(4.4svh, 8.6vw)/1.2 var(--display); }
 
 /* ---------- Khung phim ở giữa ---------- */
 .film {
-  position: relative; width: var(--f); aspect-ratio: 3 / 4; padding: 8% 13%; transform: rotate(-1.5deg);
+  position: relative; width: var(--f); padding: 8.5% 13%; transform: rotate(-1.5deg);
   background: linear-gradient(100deg, #2b1a1a, #3a2422 50%, #251616); border-radius: .3rem;
   box-shadow: 0 1.2svh 3svh rgb(120 30 60 / .38); z-index: 1;
 }
@@ -70,11 +70,14 @@ h1 { color: var(--rose); font: 400 min(4.4svh, 8.6vw)/1.2 var(--display); }
 .shot { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; overflow: hidden; background: none; font: inherit; }
 button.shot { cursor: zoom-in; }
 .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.film .shot { background: #f3dccb; border-radius: .2rem; }
-.film .shot img { filter: sepia(.3) contrast(.94) saturate(.9) brightness(1.04); }
+.film .shot { height: auto; aspect-ratio: 9 / 16; background: #f3dccb; border-radius: .2rem; }
+.film .shot img { filter: sepia(.18) contrast(.95) saturate(.95) brightness(1.05); }
 .film .shot::after { /* ánh sáng lọt phim và viền tối nhẹ */
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(75deg, rgb(255 120 50 / .38), rgb(255 170 90 / .1) 20%, transparent 36%), radial-gradient(ellipse at center, transparent 58%, rgb(60 20 15 / .38));
+  background: /* vạch ngăn hai khung phim, vệt sáng, viền tối của từng khung */
+    linear-gradient(transparent 48.9%, #321f1e 48.9% 51.1%, transparent 51.1%),
+    linear-gradient(75deg, rgb(255 120 50 / .3), rgb(255 170 90 / .08) 16%, transparent 30%),
+    radial-gradient(ellipse at center, transparent 60%, rgb(60 20 15 / .34)) 0 0 / 100% 50%;
 }
 .blank { display: grid; place-items: center; }
 .blank svg { width: 34%; fill: #f08aa4; }
@@ -138,7 +141,7 @@ button.shot { cursor: zoom-in; }
   .year { font-size: 17svh; }
   h1 { font-size: 5.6svh; }
   .end { font-size: 5svh; }
-  .board { --f: min(42svh, 31vw); --p: min(23svh, 16vw); position: static; max-width: none; display: block; width: var(--f); }
+  .board { --f: min(37svh, 28vw); --p: min(23svh, 16vw); position: static; max-width: none; display: block; width: var(--f); }
   .pair { position: absolute; inset: 0; margin: auto; padding: 0; z-index: 2; height: fit-content; width: min(calc(var(--f) + 86svh), 82vw); pointer-events: none; }
   .days, .stage { pointer-events: auto; }
   .days { width: min(28svh, 21vw); }
@@ -230,7 +233,7 @@ button.shot { cursor: zoom-in; }
 </dialog>
 <dialog class="zoom" id="zoom" aria-label="Xem ảnh"><img alt=""></dialog>
 
-<script src="noi-dung.js?v=5"></script>
+<script src="noi-dung.js?v=6"></script>
 <script>
 const C = Object.assign({ loiChao: "Happy New Year", loiKet: "Love Dan Anh Forever", chuNgay: "days love", ngayYeu: "2024-07-26", tinhCaNgayDau: false, anhDoi: "", anhEmAy: [], tamThu: "", kyTen: "" }, window.NOI_DUNG);
 const $ = id => document.getElementById(id);

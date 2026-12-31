@@ -13,7 +13,7 @@ window.NOI_DUNG = {
   chuNgay: "days love",
 
   // Ảnh hai người, nằm trong khung phim ở giữa. Ví dụ: "anh/doi.jpg"
-  anhDoi: "",
+  anhDoi: "anh/doi.jpg",
 
   // 4 ảnh của em, theo thứ tự: trên trái, trên phải, dưới trái, dưới phải
   // Ví dụ: ["anh/1.jpg", "anh/2.jpg", "anh/3.jpg", "anh/4.jpg"]
