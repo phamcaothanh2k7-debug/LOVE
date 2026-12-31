@@ -15,9 +15,9 @@ window.NOI_DUNG = {
   // Ảnh hai người, nằm trong khung phim ở giữa. Ví dụ: "anh/doi.jpg"
   anhDoi: "anh/doi.jpg",
 
-  // 4 ảnh của em, theo thứ tự: trên trái, trên phải, dưới trái, dưới phải
-  // Ví dụ: ["anh/1.jpg", "anh/2.jpg", "anh/3.jpg", "anh/4.jpg"]
-  anhEmAy: ["", "", "", ""],
+  // 5 ảnh của em. Màn hình dọc: 1 trên trái, 5 giữa trái, 3 dưới trái, 2 trên phải, 4 dưới phải
+  // Tệp "1-nho.jpg" là bản cắt nhỏ của "1.jpg". Đổi ảnh thì thay cả hai, hoặc xóa bản nhỏ.
+  anhEmAy: ["anh/1.jpg", "anh/2.jpg", "anh/3.jpg", "anh/4.jpg", "anh/5.jpg"],
 
   // Ngày bắt đầu yêu: năm-tháng-ngày
   ngayYeu: "2024-07-26",
