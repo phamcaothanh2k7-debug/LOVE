@@ -3,8 +3,11 @@
 // ============================================================
 window.NOI_DUNG = {
 
-  // Tên hoặc biệt danh của người yêu. Để trống thì trang ghi "người yêu ơi".
-  tenNguoiYeu: "Đan Anh",
+  // Câu chúc dưới số 2027
+  loiChao: "Happy New Year",
+
+  // Dòng cuối màn hình
+  loiKet: "Love Dan Anh Forever",
 
   // Ngày bắt đầu yêu: năm-tháng-ngày
   ngayYeu: "2024-07-26",
